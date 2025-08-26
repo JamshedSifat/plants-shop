@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plants-Shop</title>
+<!-- Tailwind cdn -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+   <header>
+  <div class="navbar bg-base-100 shadow-sm">
+    
+    <!-- Left: Logo -->
+    <div class="flex-1">
+      <a class="btn btn-ghost text-xl">🌱 Plants-Shop</a>
+    </div>
+
+    <!-- Middle: Menu -->
+    <div class="flex-none hidden md:flex">
+      <ul class="menu menu-horizontal px-1">
+        <li><a id="#">Shop</a></li>
+        <li><a>About</a></li>
+        <li><a>Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Right: Cart -->
+       <div class="flex-none">
+      <div class="dropdown dropdown-end">
+        <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+          <div class="indicator">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" 
+                 fill="none" viewBox="0 0 24 24" stroke="currentColor"> 
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5
+                       M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17
+                       m0 0a2 2 0 100 4 2 2 0 000-4
+                       m-8 2a2 2 0 11-4 0 2 2 0 014 0z" /> 
+            </svg>
+            <!-- <span id="quantity" class="quantity badge badge-sm indicator-item">0</span> -->
+          </div>
+
+        </div>
+
+        <!-- Dropdown content -->
+        <div tabindex="0" 
+             class="card card-compact dropdown-content bg-base-100 z-1 mt-3 w-52 shadow">
+          <div class="card-body">
+            <h1 class="text-lg font-bold"><span class="quantity">0</span> Items</h1>
+            <h1 class="font-bold">Subtotal:$<span id="price"> 0</span></h1>
+            <div id="card-container">
+              <!-- <button class="btn btn-primary btn-block">View cart</button> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</header>
+
+<main class="">
+    <section id="shop" class="w-11/12 mx-auto place-items-center">
+        <div class="plants-items ">
+            <h2 class="text-3xl font-bold my-3">Indoor-Plants</h2>
+          <div class="grid md:grid-cols-3 grid-cols-1  ">
+              <div class="card bg-base-200 w-60  m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/7.jpg"
+      alt="Shoes" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Snake Plant</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">10</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/8.jpg"
+      alt="Shoes" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Spider Plant</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">20</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/9.jpg"
+      alt="Shoes" />
+  </figure>
+ <div class="card-body">
+    <h2 class="card-title">Peace Lily</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">12</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/10.jpg"
+      alt="Shoes" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Areca Palm</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">15</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/11.jpg"
+      alt="Shoes" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Aloe Vera</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">18</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/12.jpg"
+      alt="Shoes" />
+  </figure>
+ <div class="card-body">
+    <h2 class="card-title">ZZ Plant</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-center p-2 text-md  ">price: $<span id="amount">100</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/4.jpg"
+      alt="Shoes" />
+  </figure>
+ <div class="card-body">
+    <h2 class="card-title">Pothos</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">20</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/3.jpg"
+      alt="Shoes" />
+  </figure>
+ <div class="card-body">
+    <h2 class="card-title">Rubber Plant </h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">40</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+              <div class="card bg-base-200 w-60 m-3 p-3 shadow-sm grid-span-3">
+  <figure>
+    <img class="w-50 h-62 rounded-lg"
+      src="images/2.jpg"
+      alt="Shoes" />
+  </figure>
+ <div class="card-body">
+    <h2 class="card-title">Chinese Evergreen</h2>
+    <p>A beautiful indoor plant that keeps your room fresh and full of life.</p>
+    <p class="font-bold text-lg p-2 text-md  ">price: $<span id="amount">35</span></p>
+    <div class="card-actions justify-center">
+      <button class="btn-items  btn btn-primary">Add to Cart</button>
+    </div>
+  </div>
+</div>
+          </div>
+        </div>
+    </section>
+</main>
+
+
+
+<script src="./script/index.js"></script>
+</body>
+</html>
